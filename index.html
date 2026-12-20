@@ -372,7 +372,10 @@
       font-weight: 300;
     }
     .acc-row:last-child { border-bottom: 0; }
-    .acc-row .who { color: var(--sub); font-size: 12px; display: block; }
+    .acc-row .info { text-align: left; line-height: 1.7; min-width: 0; }
+    .acc-row .who { color: var(--sub); font-size: 12px; margin-right: 6px; }
+    .acc-row .name { font-weight: 400; }
+    .acc-row .num { display: block; letter-spacing: .2px; }
     .acc-row .copy {
       border: 1px solid var(--hairline);
       background: transparent;
@@ -792,16 +795,16 @@
       <button class="acc-toggle" onclick="toggleAcc(this)">신랑측 계좌번호 <span class="arrow">⌄</span></button>
       <div class="acc-body">
         <!-- TODO: 계좌번호 -->
-        <div class="acc-row"><div><span class="who">신랑</span>○○은행 000-0000-0000</div><button class="copy" onclick="copyText('○○은행 000-0000-0000', this)">복사</button></div>
-        <div class="acc-row"><div><span class="who">아버지</span>○○은행 000-0000-0000</div><button class="copy" onclick="copyText('○○은행 000-0000-0000', this)">복사</button></div>
+        <div class="acc-row"><div class="info"><span class="who">신랑</span><span class="num">○○은행 000-0000-0000</span></div><button class="copy" onclick="copyText('○○은행 000-0000-0000', this)">복사</button></div>
+        <div class="acc-row"><div class="info"><span class="who">아버지</span><span class="num">○○은행 000-0000-0000</span></div><button class="copy" onclick="copyText('○○은행 000-0000-0000', this)">복사</button></div>
       </div>
     </div>
     <div class="acc-group">
       <button class="acc-toggle" onclick="toggleAcc(this)">신부측 계좌번호 <span class="arrow">⌄</span></button>
       <div class="acc-body">
-        <div class="acc-row"><div><span class="who">아버지</span>신한 110-209-257731 정건원</div><button class="copy" onclick="copyText('신한 110-209-257731', this)">복사</button></div>
-        <div class="acc-row"><div><span class="who">어머니</span>농협 207170-51-106986 박미선</div><button class="copy" onclick="copyText('농협 207170-51-106986', this)">복사</button></div>
-        <div class="acc-row"><div><span class="who">신부</span>우리 1002-662-725105 정한나</div><button class="copy" onclick="copyText('우리 1002-662-725105', this)">복사</button></div>
+        <div class="acc-row"><div class="info"><span class="who">아버지</span><span class="name">정건원</span><span class="num">신한 110-209-257731</span></div><button class="copy" onclick="copyText('신한 110-209-257731', this)">복사</button></div>
+        <div class="acc-row"><div class="info"><span class="who">어머니</span><span class="name">박미선</span><span class="num">농협 207170-51-106986</span></div><button class="copy" onclick="copyText('농협 207170-51-106986', this)">복사</button></div>
+        <div class="acc-row"><div class="info"><span class="who">신부</span><span class="name">정한나</span><span class="num">우리 1002-662-725105</span></div><button class="copy" onclick="copyText('우리 1002-662-725105', this)">복사</button></div>
       </div>
     </div>
   </section>
